@@ -1,0 +1,20 @@
+.item {
+  list-style: none;
+  background-color: rgb(255, 208, 0);
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px;
+  width: 450px;
+}
+.deleteButton {
+  float: right;
+  padding: 10px;
+  border: none;
+  border-radius: 7px;
+  background-color: rgb(255, 224, 85);
+  color: white;
+  cursor: pointer;
+}
+.completed {
+  text-decoration: line-through;
+}
